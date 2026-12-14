@@ -42,10 +42,7 @@ Developer me = Developer.builder()
     .backend("Java","Spring Boot")
     .frontend("React","JavaScript")
     .database("MySQL")
-    .cloud("AWS")
     .tools("Git","GitHub","VS Code")
-    .currentlyLearning("Microservices")
-    .status("Open to Internship")
     .build();
 ```
 
@@ -126,7 +123,7 @@ Developer me = Developer.builder()
 
 | Project | Technology |
 |---------|------------|
-| ShopSphere – E-commerce Management System | Java, JDBC, MySQL | Spring Boot 
+| ShopSphere – E-commerce Management System |Java,MySQL|Spring Boot 
 | Products_Management_APIs_Project | Profectional Rest API | 
 
 ---
