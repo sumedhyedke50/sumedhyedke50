@@ -126,9 +126,8 @@ Developer me = Developer.builder()
 
 | Project | Technology |
 |---------|------------|
-| Student Management System | Java, JDBC, MySQL |
-| Bakery Management System | PHP, MySQL |
-| Portfolio Website | React |
+| ShopSphere – E-commerce Management System | Java, JDBC, MySQL | Spring Boot 
+| Products_Management_APIs_Project | Profectional Rest API | 
 
 ---
 
